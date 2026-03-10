@@ -1,0 +1,5 @@
+{
+  "name": "CPQ Task Hub",
+  "description": "A comprehensive task management dashboard for CPQ inquiry processes, supporting Vendor Selection, Risk Verification, and Approval workflows with detailed tracking and data consistency.",
+  "requestFramePermissions": []
+}
